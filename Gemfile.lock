@@ -2,28 +2,31 @@ GEM
   remote: https://rubygems.org/
   specs:
     diff-lcs (1.6.2)
-    language_server-protocol (3.17.0.5)
+    language_server-protocol (3.17.0.6)
     logger (1.7.0)
-    prism (1.6.0)
-    rbs (3.9.5)
+    prism (1.9.0)
+    rbs (4.2.0)
       logger
+      prism (>= 1.6.0)
+      tsort
     rspec (3.13.2)
       rspec-core (~> 3.13.0)
       rspec-expectations (~> 3.13.0)
       rspec-mocks (~> 3.13.0)
-    rspec-core (3.13.6)
+    rspec-core (3.13.7)
       rspec-support (~> 3.13.0)
-    rspec-expectations (3.13.5)
+    rspec-expectations (3.13.6)
       diff-lcs (>= 1.2.0, < 2.0)
       rspec-support (~> 3.13.0)
-    rspec-mocks (3.13.7)
+    rspec-mocks (3.13.9)
       diff-lcs (>= 1.2.0, < 2.0)
       rspec-support (~> 3.13.0)
-    rspec-support (3.13.6)
-    ruby-lsp (0.26.4)
+    rspec-support (3.13.8)
+    ruby-lsp (0.26.11)
       language_server-protocol (~> 3.17.0)
       prism (>= 1.2, < 2.0)
       rbs (>= 3, < 5)
+    tsort (0.2.0)
 
 PLATFORMS
   ruby
@@ -34,4 +37,4 @@ DEPENDENCIES
   ruby-lsp (~> 0.26.4)
 
 BUNDLED WITH
-   2.6.9
+  4.0.20

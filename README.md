@@ -1,1 +1,1 @@
-# AoC-25
+# AoC Ruby
